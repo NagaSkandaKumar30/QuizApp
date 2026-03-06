@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f6f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.quiz-container {
+  background-color: #ffffff;
+  width: 360px;
+  padding: 30px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.quiz-header {
+  margin-bottom: 20px;
+}
+
+.quiz-header h2 {
+  margin: 0;
+  font-size: 20px;
+  color: #2c3e50;
+}
+
+.question-count {
+  font-size: 13px;
+  color: #777;
+  margin-top: 5px;
+}
+
+/* Progress Bar */
+.progress-bar {
+  height: 6px;
+  background-color: #e0e0e0;
+  border-radius: 4px;
+  margin-top: 10px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  background-color: #2c3e50;
+  transition: width 0.3s ease;
+}
+
+.quiz-container p {
+  font-weight: 500;
+  margin: 20px 0 15px;
+  color: #333;
+}
+
+.option {
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #444;
+}
+
+button {
+  width: 100%;
+  padding: 8px;
+  margin-top: 15px;
+  border-radius: 5px;
+  border: 1px solid #2c3e50;
+  background-color: #2c3e50;
+  color: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover:not(:disabled) {
+  background-color: #1a252f;
+}
+
+button:disabled {
+  background-color: #b0b0b0;
+  border: 1px solid #b0b0b0;
+  cursor: not-allowed;
+}
